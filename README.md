@@ -1,0 +1,3 @@
+# ICT Lab 12 - Summary
+Git is a distributed version control system that tracks changes to files.
+Git lets many developers work on the same project safely.
